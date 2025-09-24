@@ -2,3 +2,5 @@ Hello GitHub! My first repo.
 
 This is a new line added to practice Git workflow!
 Learning how to use GitHub Desktop is fun.
+
+Sukuna is Stronger Than Gojo
